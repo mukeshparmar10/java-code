@@ -1,0 +1,671 @@
+@media screen and (max-width: 320px) {
+
+	.logo img {
+    max-width: 26% !important;
+    text-align: center;
+    left: 14px;
+    padding-top: 6px;
+}
+
+
+/*	.search {margin-top: -21px;
+    width: 106px;
+    padding-left: 0;
+    height: 20px;
+    left: -138px;
+}
+
+ 	.search_button {top: 7px;
+    left: -198px;
+    height: 20px;
+    width: 60px;
+} */
+
+/*  .search {
+    top: 0;
+    background-color: #ffffff;
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    background-size: 17px auto;
+    left: -205px;
+
+}
+ 	
+.far fa-heart {
+	font-size: none;
+}
+
+ 	.searchbar-wrap {
+    margin: 0 auto;
+    width: 100%;
+    text-align: center;
+    background-color: #8a181a;
+    height: 150px;
+    position: relative;
+}
+
+.block h2 {
+  	font-size: 17px; 
+    padding-top: 15px;
+    padding-left: 88px;
+    
+}
+
+.search_inventory-year { width: 80px; left: 1px; margin-top: 48px; }
+.search_inventory-make { width: 80px; left: 94px; margin-top: 48px;}
+.search_inventory-model { width: 80px; left: 200px; margin-top: 48px;}
+.search_inventory-btn { width: 112px; right: 129px; margin-top: 100px; }
+
+
+.col-name  {
+
+    padding-top: 19px;
+    position: absolute;
+    left: 100px;
+}
+
+
+
+.banner img {width: 95%;}
+
+.category {width: 100%;}
+.card-title {
+	font-family: 'lato', sans-serif;
+	font-size: 35px;
+	font-weight: 500;
+	color: #ffffff;
+	background-color: #8a171a;
+	width: 302px;
+    height: 54px;
+    position: absolute;
+    bottom: -12px;
+    text-align: center;
+    padding-top: 4px;
+}
+
+
+
+.arrivals {
+	background-image: url("../images/arrivalsBG.png");
+	text-align: center;
+	height: auto;
+	width: 100%;
+
+}
+.arrivals-title h6 {
+    font-size: 24px;
+    padding-top: 27px;
+  }
+.row { margin-right: 0; }
+
+.button  { width: 304px;}
+
+
+.brand img {width: 100%;}
+
+.footer {padding-left: 35px;}
+
+
+.footer-logo img {
+    padding-left: 0px;
+    width: 80%;
+}
+
+.finfo h6 {
+     width: 73%;
+     margin-left: 0;
+}
+
+}  
+
+@media only screen and (min-device-width : 321px) and (max-device-width : 568px) {
+
+	.logo img {
+    max-width: 53% !important;
+    text-align: center;
+    left: 14px;
+}
+
+
+	.search { width: 238px;}
+ 	.search_button { left: 14px;}
+ 	.searchbar-wrap {
+    margin: 0 auto;
+    width: 100%;
+    text-align: center;
+    background-color: #8a181a;
+    height: 150px;
+    position: relative;
+}
+
+.block h2 {
+  	font-size: 17px; 
+    padding-top: 15px;
+    padding-left: 118px;
+    
+}
+
+.search_inventory-year { width: 80px; left: 21px; margin-top: 48px; }
+.search_inventory-make { width: 80px; left: 119px; margin-top: 48px;}
+.search_inventory-model { width: 80px; left: 240px; margin-top: 48px;}
+.search_inventory-btn { width: 112px; right: 129px; margin-top: 100px; }
+
+
+.col-name  {
+
+    padding-top: 19px;
+    position: absolute;
+    left: 100px;
+}
+
+.banner img {width: 100%;}
+
+.category {width: 100%;}
+.card-title {
+	font-family: 'lato', sans-serif;
+	font-size: 35px;
+	font-weight: 500;
+	color: #ffffff;
+	background-color: #8a171a;
+	width: 318px;
+    height: 54px;
+    position: absolute;
+    bottom: -12px;
+    text-align: center;
+    padding-top: 4px;
+    padding-left: 94px;
+}
+
+
+
+.arrivals {
+	background-image: url("../images/arrivalsBG.png");
+	text-align: center;
+	height: auto;
+	width: 100%;
+
+}
+
+.row { margin-right: 0; }
+.arrivals-title h6 {
+    font-size: 24px;
+    padding-top: 27px;
+  }
+
+
+.button  { width: 375px;}
+
+
+.brand img {width: 100%;}
+
+.footer {padding-left: 35px;}
+
+
+.footer-logo img {
+    padding-left: 0px;
+    width: 80%;
+}
+
+.finfo h6 {
+     width: 73%;
+     margin-left: 0;
+}
+
+.payment ul li img {
+
+}
+
+
+}	
+
+
+@media only screen and (min-device-width: 480px) and (max-device-width: 767px) {
+
+	.logo img {
+    max-width: 53% !important;
+    text-align: center;
+    left: 14px;
+}
+
+
+	.search {margin-top: 80px; width: 238px;}
+ 	.search_button {top: -17px; left: 14px;}
+ 	.col name {text-align: center;}
+
+ 	.advancesearch {
+    margin: 0 auto;
+    width: 100%;
+    /* max-width: 596px; */
+    text-align: center;
+    background-color: #8a181a;
+    height: 293px;
+    position: relative;
+    /* display: inline-flex; */
+    display: flex;
+}
+
+.col-name  {
+
+    padding-top: 19px;
+    position: absolute;
+    left: 100px;
+}
+
+.search_inventory-make {
+   position: absolute;
+    left: 80px;
+    width: 231px;
+    margin-top: 54px;
+
+}
+.search_inventory-model {
+	position: absolute;
+    left: 35px;
+    width: 231px;
+    margin-top: 114px;
+}
+.search_inventory-parts {
+	position: absolute;
+    /* right: -20px; */
+    width: 200px;
+    left: 6px;
+    width: 231px;
+    margin-top: 174px;
+}
+.search_inventory-btn {
+	position: absolute;
+    right: 0;
+    width: 231px;
+    margin-top: 229px;
+    left: 5px;
+}
+
+.banner img {width: 100%;}
+
+.category {width: 100%;}
+.card-title {
+	font-family: 'lato', sans-serif;
+	font-size: 35px;
+	font-weight: 500;
+	color: #ffffff;
+	background-color: #8a171a;
+	width: 318px;
+    height: 54px;
+    position: absolute;
+    bottom: -12px;
+    text-align: center;
+    padding-top: 4px;
+}
+
+
+
+.arrivals {
+	background-image: url("../images/arrivalsBG.png");
+	text-align: center;
+	height: auto;
+	width: 100%;
+
+}
+.arrivals-title h6 {
+    font-size: 24px;
+    padding-top: 27px;
+  }
+
+
+.button  { width: 320px;}
+
+
+.brand img {width: 100%;}
+
+.footer {padding-left: 35px;}
+
+
+.footer-logo img {
+    padding-left: 0px;
+    width: 80%;
+}
+
+.finfo h6 {
+     width: 73%;
+     margin-left: 0;
+}
+
+}
+
+
+@media screen and (min-device-width: 600px) and (max-device-width: 990px) {
+
+
+}
+
+
+
+
+@media only screen and (min-device-width: 990px) and (max-device-width: 1200px) {
+
+.logo img { left: 0; }
+.search_des {padding-top: 26px;}
+
+
+.advancesearch {
+    margin: 0 auto;
+    width: 100%;
+    text-align: center;
+    background-color: #8a181a;
+    height: 90px;
+    position: relative;
+}
+
+.search_inventory-year { left: 169px;}
+.search_inventory-make { left: 339px;}
+.search_inventory-model { right: 210px; }
+.search_inventory-btn { right: 93px; }
+
+
+
+
+
+.banner img  {
+	width: 98.7%;
+ }
+
+.category {
+	text-align: center;	
+}
+.card-title {
+	font-family: 'lato', sans-serif;
+	font-size: 35px;
+	font-weight: 500;
+	color: #ffffff;
+	background-color: #8a171a;
+	width: 318px;
+    height: 54px;
+    position: absolute;
+    bottom: -12px;
+    text-align: center;
+    padding-top: 4px;
+}
+
+.button  { 
+	width: 232px;
+	padding: 10px 41px;
+	}
+
+.arrivals {height: auto;}
+	
+}
+
+.footer {
+	width: 100%;
+	background-color: #000000;
+	padding-top: 30px;
+	padding-left: 70px;
+}
+
+.footer-logo {
+	width: 33.3%
+}
+.footer-logo img {
+    padding-left: 3px;
+}
+
+
+.footer-logo p {
+	font-family: 'Rubik', sans-serif;
+	font-size: 16px;
+	color: #ffffff;
+	padding-top: 15px;
+
+}
+
+.finfo h6 {
+	font-family: 'Rubik',sans-serif;
+	font-size: 28px;
+	color: #ffffff;
+	border-bottom: 1px solid #ffffff;
+	width: 50%;
+
+}
+
+.finfo ul {
+	padding: 0;
+	margin: 0;
+}
+
+.finfo ul li {
+	display: block;
+	list-style: none;
+}
+
+.finfo ul li a {
+	font-family: 'Rubik', sans-serif;
+	font-size: 20px;
+	color: #ffffff;
+	font-weight: 400px;
+	text-decoration: none; 
+}
+
+.fservices h6 {
+	font-family: 'Rubik',sans-serif;
+	font-size: 28px;
+	color: #ffffff;
+	border-bottom: 1px solid #ffffff;
+	width: 71%;
+	
+
+} 
+
+.fservices ul {
+	padding: 0;
+	margin: 0;
+}
+
+.fservices ul li {
+	display: block;
+	list-style: none;
+}
+
+.fservices ul li a {
+	font-family: 'Rubik', sans-serif;
+	font-size: 20px;
+	color: #ffffff;
+	font-weight: 400px;
+	text-decoration: none; 
+}
+
+
+.faccount h6 {
+	font-family: 'Rubik',sans-serif;
+	font-size: 28px;
+	color: #ffffff;
+	border-bottom: 1px solid #ffffff;
+	width: 44%;
+}
+
+.faccount ul {
+	padding: 0;
+	margin: 0;
+}
+
+.faccount ul li {
+	display: block;
+	list-style: none;
+}
+
+.faccount ul li a {
+	font-family: 'Rubik', sans-serif;
+	font-size: 20px;
+	color: #ffffff;
+	font-weight: 400px;
+	text-decoration: none; 
+}
+
+.socialmedia {
+	padding-top: 30px;
+}
+
+.socialmedia h6 {
+	font-family: 'Rubik', sans-serif;
+	font-size: 28px;
+	color: #ffffff;
+
+}
+
+.socialmedia ul {
+	padding: 0;
+	margin: 0;
+}
+
+.socialmedia ul li {
+	display: inline;
+	list-style: none;
+	padding-left: 10px;
+}
+
+
+.payment {padding-top: 30px;}
+
+.payment h6 {
+	font-family: 'Rubik', sans-serif;
+	font-size: 28px;
+	color: #ffffff;
+}
+
+.payment ul {
+	padding: 0;
+	margin: 0;
+}
+
+.payment ul li {
+	display: inline;
+	list-style: none;
+}
+
+}
+
+
+
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+  
+  .logo img {
+    max-width: 26% !important;
+    text-align: center;
+    left: 14px;
+    padding-top: 6px;
+}
+
+
+/*	.search {margin-top: -21px;
+    width: 106px;
+    padding-left: 0;
+    height: 20px;
+    left: -138px;
+}
+
+ 	.search_button {top: 7px;
+    left: -198px;
+    height: 20px;
+    width: 60px;
+} */
+
+.search {
+    top: 0;
+    background-color: #ffffff;
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    background-size: 17px auto;
+    left: -205px;
+
+}
+ 	
+.far fa-heart {
+	font-size: none;
+}
+
+ 	.searchbar-wrap {
+    margin: 0 auto;
+    width: 100%;
+    text-align: center;
+    background-color: #8a181a;
+    height: 150px;
+    position: relative;
+}
+
+.block h2 {
+  	font-size: 17px; 
+    padding-top: 15px;
+    padding-left: 88px;
+    
+}
+
+.search_inventory-year { width: 80px; left: 1px; margin-top: 48px; }
+.search_inventory-make { width: 80px; left: 94px; margin-top: 48px;}
+.search_inventory-model { width: 80px; left: 200px; margin-top: 48px;}
+.search_inventory-btn { width: 112px; right: 129px; margin-top: 100px; }
+
+
+.col-name  {
+
+    padding-top: 19px;
+    position: absolute;
+    left: 100px;
+}
+
+
+
+.banner img {width: 95%;}
+
+.category {width: 100%;}
+.card-title {
+	font-family: 'lato', sans-serif;
+	font-size: 35px;
+	font-weight: 500;
+	color: #ffffff;
+	background-color: #8a171a;
+	width: 302px;
+    height: 54px;
+    position: absolute;
+    bottom: -12px;
+    text-align: center;
+    padding-top: 4px;
+}
+
+
+
+.arrivals {
+	background-image: url("../images/arrivalsBG.png");
+	text-align: center;
+	height: auto;
+	width: 100%;
+
+}
+.arrivals-title h6 {
+    font-size: 24px;
+    padding-top: 27px;
+  }
+.row { margin-right: 0; }
+
+.button  { width: 304px;}
+
+
+.brand img {width: 100%;}
+
+.footer {padding-left: 35px;}
+
+
+.footer-logo img {
+    padding-left: 0px;
+    width: 80%;
+}
+
+.finfo h6 {
+     width: 73%;
+     margin-left: 0;
+}
+
+
+}
